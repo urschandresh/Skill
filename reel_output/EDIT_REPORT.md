@@ -17,43 +17,42 @@ The raw clip is an **unpacking**, not a packing. It opens on a fully decorated c
 
 I kept the real order of events rather than reversing the footage. Reversed hands and a light stick switching off would look fake. So the title says **"what's in my bag"** rather than "get ready with me".
 
-## 3. Product coverage (18 of 18 unique items)
-Every item in `PRODUCT_INVENTORY.csv` has its own captioned segment in the reel. Source timestamps are there too.
+## 3. Product coverage (v2: captions revised by the creator)
+All 18 items are covered. The strap (P02) is still on screen, under the "CLEAR BAG" caption, but it has no caption of its own, as the creator asked.
 
-| Reel time | Caption | Source | Speed |
+**Caption style:** a bold caps item name (Anton, white, black outline) that types on. Under it is a lowercase Gen Z line (Baloo 2, pastel colours that cycle), which types on second. An emoji then pops in at the end of that line.
+
+| Reel time | Caption / Gen Z line | Source | Speed |
 |---|---|---|---|
-| 0.50–2.73 | CLEAR JUNGKOOK BAG (after the title) | 2.6–6.4 | 1.70× |
-| 2.73–4.00 | FLORAL BAG STRAP | 6.6–9.4 | 2.21× |
-| 4.00–5.50 | PHOTOCARD HOLDER KEYCHAIN | 10.8–14.4 | 2.40× |
-| 5.50–6.73 | COMPACT UMBRELLA | 36.4–40.0 | 2.92× |
-| 6.73–8.50 | JUNGKOOK HAND FAN (both sides shown) | 43.8–48.4 | 2.60× |
-| 8.50–9.73 | DETTOL HAND SANITIZER | 50.9–52.2 | 1.05× |
-| 9.73–11.00 | ORANGE MINI CASE ⚠ | 55.9–57.5 | 1.26× |
-| 11.00–12.27 | PINK LIP BALM + HEART KEYCHAIN ⚠ | 60.4–62.6 | 1.74× |
-| 12.27–13.50 | PINK MINI POUCH | 66.4–69.2 | 2.27× |
-| 13.50–15.00 | RAINCARE RAIN PONCHO ⚠ | 73.6–77.6 | 2.67× |
-| 15.00–17.73 | ARMY BOMB LIGHT STICK, then "LIGHT CHECK!" | 80.2–83.0 and 85.0–90.4 | 2.8× / 3.1× |
-| 17.73–19.00 | LIQUID I.V. HYDRATION STICKS | 98.9–100.5 | 1.26× |
-| 19.00–20.27 | WHITE SLIPPERS | 104.6–106.4 | 1.42× |
-| 20.27–21.50 | JUNGKOOK NAME BANNER | 108.8–110.9 | 1.70× |
-| 21.50–22.73 | PINK FACE MASKS ⚠ | 115.6–117.6 | 1.62× |
-| 22.73–23.73 | PHONE | 120.8–121.9 | 1.10× |
-| 23.73–25.27 | FILM-STRIP PHOTO INSERT | 132.4–136.4 | 2.61× |
-| 25.27–27.50 | PHOTO-STRIP FREEBIES, then "A WHOLE BAG FULL" ⚠ | 153.0–156.0 and 158.4–160.4 | 3.0× / 1.6× |
-| 0.00–0.50 and 27.50–29.73 | Final spread; "that's everything!" | 172.2–176.2 | 1.2–1.3× |
+| 0.00–1.75 | Title: "what's in my bag for", with the pill "BTS ARIRANG CONCERT · SINGAPORE" | 172.5–173.1, then 2.6– | — |
+| 1.85–4.00 | CLEAR BAG / stadium approved, no notes 💅 | 2.6–9.4 | 1.7× / 2.2× |
+| 4.00–5.50 | PHOTOCARD HOLDER / JK on my hip 24/7 🫶 | 10.8–14.4 | 2.40× |
+| 5.50–6.73 | UMBRELLA / SG weather is moody fr ☔ | 36.4–40.0 | 2.92× |
+| 6.73–8.50 | JUNGKOOK FAN / his face = my AC 🫠 | 43.8–48.4 | 2.60× |
+| 8.50–9.73 | SANITIZER / germs? not invited 🧼 | 50.9–52.2 | 1.05× |
+| 9.73–11.00 | SUNSCREEN / SPF is non-negotiable 🌞 | 55.9–57.5 | 1.26× |
+| 11.00–12.27 | LIP BALM + CLUTCH / hair & lips said: ate 💋 | 60.4–62.6 | 1.74× |
+| 12.27–13.50 | MINI POUCH / small but she carries 👛 | 66.4–69.2 | 2.27× |
+| 13.50–15.00 | RAIN PONCHO / rain or shine, we stan 🌧 | 73.6–77.6 | 2.67× |
+| 15.00–17.73 | ARMY BOMB / the real MVP 💜, then light check, bestie ✨ | 80.2–83.0 and 85.0–90.4 | 2.8× / 3.1× |
+| 17.73–19.00 | LIQUID I.V. / screaming = dehydration 💧 | 98.9–100.5 | 1.26× |
+| 19.00–20.27 | SLIPPERS / for when my feet give up 🥲 | 104.6–106.4 | 1.42× |
+| 20.27–21.50 | JUNGKOOK NAME BANNER / bias? obviously 🐰 | 108.8–110.9 | 1.70× |
+| 21.50–22.73 | FOLDABLE WATER BOTTLE / folds flat, slay 🫡 | 115.6–117.6 | 1.62× |
+| 22.73–23.73 | POWERBANK / 0% battery? not today 🔋 | 120.8–121.9 | 1.10× |
+| 23.73–25.27 | FILM-STRIP PHOTO INSERT / aesthetic? obviously ✨ | 132.4–136.4 | 2.61× |
+| 25.27–27.50 | FREEBIES / a whole bag for my ARMYs 🎀 | 153.0–156.0 and 158.4–160.4 | 3.0× / 1.6× |
+| 27.50–29.73 | Final spread; outro "see u there, ARMY!" | 172.2–176.2 | 1.2–1.3× |
 
-**Speed:** speeds stay between 1.05× and 3.1×. Short reveals run near normal speed; repetitive handling and demos run faster. I didn't need anything above 4× because the idle stretches were cut out instead.
+**Items the creator corrected:**
+- Sunscreen
+- Lip balm + clutch
+- Foldable water bottle
+- Powerbank
+- Freebies
+- Clear bag, slippers and sanitizer (shorter names)
 
-### ⚠ Please check before posting
-I didn't make up names or brands. Where nothing was legible, I used a generic description:
-- **Orange mini case (55–57.6 s):** the script logo on it is unreadable and I can't tell what kind of product it is.
-- **Pink lip balm (60–63 s):** only "…lip balm" is legible on the label. The brand isn't readable.
-- **Raincare pack (73–78 s):** "raincare" is legible. That it's a rain poncho is my reading of the icons on the pack.
-- **Pink fabric items (115–118 s):** they look like folded face masks with ear loops, but that's an inference.
-- **Paper bag of packs (150–168 s):** a bag full of identical photo-strip packs reads as fan freebies, but that's an inference. The Blinkit × Feeding India print is only the paper bag's branding, so I left it out of the caption.
-- **Light stick:** identified by its distinctive shape as BTS's ARMY Bomb. The version can't be identified.
-
-To fix any caption, edit `TIMELINE` in `EDIT_VIDEO.py` and run it again.
+**Still unconfirmed:** that the Raincare pack is a rain poncho is still my reading of the icons on the pack.
 
 ## 4. Footage removed
 - **Idle stretches:** 17–36 s (turning the bag around and fiddling with zips), 122–132 s and 141–150 s (repacking and reaching).
@@ -82,14 +81,14 @@ To fix any caption, edit `TIMELINE` in `EDIT_VIDEO.py` and run it again.
   - All 23 cuts land on 8th-note boundaries (within one frame).
   - To use your own track, replace the music bed in `_work/music.wav` and re-mux.
 
-## 6. QA results (final render)
+## 6. QA results (v2 render, same 29.73 s timeline)
 | Check | Result |
 |---|---|
 | Duration | 29.73 s (target 28–32 s) ✅ |
 | Frames | 892 at a constant 30 fps; decodes with no errors ✅ |
 | Black frames or bars | none (`blackdetect`) ✅ |
 | Audio | −16.7 LUFS integrated, peak −1.66 dBFS, no clipping ✅ |
-| Every item captioned and visible while its caption is up | ✅ checked on frame sheets every 0.25 s |
+| Every item captioned and visible while its caption is up; Gen Z lines and emoji fit the width | ✅ checked on frame sheets every 0.25 s and on full-resolution crops |
 | Text clipped or covering a product | none after the fixes below ✅ |
 
 **Fixed during QA:**

@@ -1,19 +1,19 @@
 id,product,brand,identification,first_appearance_s,best_visibility_s,actions_s,notes,reel_in_s,reel_out_s,caption
-P01,Clear PVC crossbody bag decorated for Jungkook (BTS),not identifiable,confirmed,0.0,4.5,0.0-6.0 bag shown & turned,"starting state, fully decorated",0.5,2.73,CLEAR JUNGKOOK BAG
-P02,Floral bag strap (cream with blue flowers),not identifiable,confirmed,0.0,1.5,6.5-10.0 strap unclipped,removed,2.73,4.0,FLORAL BAG STRAP
-P03,Photocard holder keychain on pink/purple lanyard,not identifiable,confirmed,0.0,11.2,10.5-17.0 unclipped & shown,removed; lanyard print not legible,4.0,5.5,PHOTOCARD HOLDER KEYCHAIN
-P04,Compact umbrella (navy),not identifiable,confirmed,36.0,38.5,36.0-41.0 taken out & shown,removed,5.5,6.73,COMPACT UMBRELLA
-P05,Two-sided Jungkook photo hand fan (green bunny side / photo side),not identifiable,confirmed,0.0,44.3,"43.0-48.5 taken out, flipped to show both sides",visible inside bag from 0.0,6.73,8.5,JUNGKOOK HAND FAN
-P06,Hand sanitizer,Dettol,confirmed,51.0,51.8,50.8-52.5 taken out,brand legible on bottle,8.5,9.73,DETTOL HAND SANITIZER
-P07,Small orange case/bottle with script logo,not identifiable,review,55.0,56.6,54.5-57.6 taken out & shown,logo not legible; product type not identifiable,9.73,11.0,ORANGE MINI CASE
-P08,Pink lip balm (crayon-style) with gold heart keychain,not identifiable,review,60.0,61.8,60.0-63.0 taken out,label partly legible ('...lip balm'); brand not legible,11.0,12.27,PINK LIP BALM + HEART KEYCHAIN
-P09,Small pink zip pouch,not identifiable,confirmed,66.0,68.0,66.0-70.0 taken out,contents not shown,12.27,13.5,PINK MINI POUCH
-P10,Rain poncho / raincoat pack,raincare,review,73.0,77.0,73.0-78.0 taken out & shown,brand legible; item type inferred from pack icons,13.5,15.0,RAINCARE RAIN PONCHO
-P11,BTS official light stick (ARMY Bomb),BTS / ARMY Bomb,confirmed,80.0,86.5,"80.0-93.0 taken out; 84.5-92.0 switched on, colour modes shown",version not identifiable,15.0,17.73,ARMY BOMB LIGHT STICK
-P12,Hydration drink-mix sticks (2),Liquid I.V.,confirmed,98.0,99.6,98.0-101.0 taken out,brand legible,17.73,19.0,LIQUID I.V. HYDRATION STICKS
-P13,White slippers in plastic sleeve,not identifiable,confirmed,104.0,105.5,104.0-107.0 taken out & shown,,19.0,20.27,WHITE SLIPPERS
+P01,Clear PVC crossbody bag decorated for Jungkook (BTS),not identifiable,confirmed,0.0,4.5,0.0-6.0 bag shown & turned,"starting state, fully decorated",0.5,2.73,CLEAR BAG
+P02,Floral bag strap (cream with blue flowers),not identifiable,confirmed,0.0,1.5,6.5-10.0 strap unclipped,shown under the CLEAR BAG caption; not captioned at the creator's request,2.73,4.0,CLEAR BAG
+P03,Photocard holder keychain on pink/purple lanyard,not identifiable,confirmed,0.0,11.2,10.5-17.0 unclipped & shown,removed; lanyard print not legible,4.0,5.5,PHOTOCARD HOLDER
+P04,Compact umbrella (navy),not identifiable,confirmed,36.0,38.5,36.0-41.0 taken out & shown,removed,5.5,6.73,UMBRELLA
+P05,Two-sided Jungkook photo hand fan (green bunny side / photo side),not identifiable,confirmed,0.0,44.3,"43.0-48.5 taken out, flipped to show both sides",visible inside bag from 0.0,6.73,8.5,JUNGKOOK FAN
+P06,Hand sanitizer,Dettol,confirmed,51.0,51.8,50.8-52.5 taken out,brand legible on bottle,8.5,9.73,SANITIZER
+P07,Sunscreen (orange bottle),not identifiable,confirmed by creator,55.0,56.6,54.5-57.6 taken out & shown,brand logo not legible,9.73,11.0,SUNSCREEN
+P08,Lip balm (pink) and gold clutch (hair claw clip),not identifiable,confirmed by creator,60.0,61.8,60.0-63.0 taken out,brand not legible,11.0,12.27,LIP BALM + CLUTCH
+P09,Small pink zip pouch,not identifiable,confirmed,66.0,68.0,66.0-70.0 taken out,contents not shown,12.27,13.5,MINI POUCH
+P10,Rain poncho / raincoat pack,raincare,review,73.0,77.0,73.0-78.0 taken out & shown,brand legible; item type inferred from pack icons,13.5,15.0,RAIN PONCHO
+P11,BTS official light stick (ARMY Bomb),BTS / ARMY Bomb,confirmed,80.0,86.5,"80.0-93.0 taken out; 84.5-92.0 switched on, colour modes shown",version not identifiable,15.0,17.73,ARMY BOMB
+P12,Hydration drink-mix sticks (2),Liquid I.V.,confirmed,98.0,99.6,98.0-101.0 taken out,brand legible,17.73,19.0,LIQUID I.V.
+P13,"Slippers (white, in plastic sleeve)",not identifiable,confirmed,104.0,105.5,104.0-107.0 taken out & shown,,19.0,20.27,SLIPPERS
 P14,JUNGKOOK name banner (insert from front panel),not identifiable,confirmed,0.0,110.0,108.5-112.0 slid out & shown,visible on bag front from 0.0,20.27,21.5,JUNGKOOK NAME BANNER
-P15,Pink fabric items with loops (appear to be face masks),not identifiable,review,115.0,116.4,115.0-118.0 taken out,identity inferred; please confirm,21.5,22.73,PINK FACE MASKS
-P16,Phone,not identifiable,confirmed,120.5,121.3,120.5-122.0 taken out,model not identified,22.73,23.73,PHONE
+P15,Foldable water bottle (pink),not identifiable,confirmed by creator,115.0,116.4,115.0-118.0 taken out,,21.5,22.73,FOLDABLE WATER BOTTLE
+P16,Powerbank,not identifiable,confirmed by creator,120.5,121.3,120.5-122.0 taken out,model not identified,22.73,23.73,POWERBANK
 P17,Film-strip photo insert (front window display),not identifiable,confirmed,0.0,134.0,"131.5-141.5 pulled out, shown, put back",visible on bag front from 0.0,23.73,25.27,FILM-STRIP PHOTO INSERT
-P18,Paper bag full of photo-strip packs (likely fan freebies),Blinkit x Feeding India (paper bag only),review,150.0,159.5,"150.0-168.0 bag brought in, opened, one pack shown","'freebies' inferred from quantity; bag branding is packaging, not the product",25.27,27.5,PHOTO-STRIP FREEBIES
+P18,Freebies (paper bag full of packs to give away),not identifiable,confirmed by creator,150.0,159.5,"150.0-168.0 bag brought in, opened, one pack shown","Blinkit x Feeding India print is the paper bag's branding, not the product",25.27,27.5,FREEBIES
