@@ -1,6 +1,6 @@
 # Edit report: "what's in my bag" (Jungkook bag edition)
 
-**Output:** `FINAL_REEL.mp4` is 29.73 s long, 1080×1920 (9:16), 30 fps. Video is H.264 High, yuv420p; audio is AAC 44.1 kHz stereo at 192 kb/s. The file is 39 MB with faststart.
+**Output:** `FINAL_REEL.mp4` is 40.00 s long, 1080×1920 (9:16), 30 fps. Video is H.264 High, yuv420p; audio is AAC 44.1 kHz stereo at 192 kb/s. The file is 39 MB with faststart.
 **Source:** `VN20261220_040346.mp4` is 177.9 s long, 720×1280 portrait (stored as 1280×720 with a −90° rotation flag). It was only read, never modified.
 
 ## 1. What the reference taught (creative direction)
@@ -17,32 +17,32 @@ The raw clip is an **unpacking**, not a packing. It opens on a fully decorated c
 
 I kept the real order of events rather than reversing the footage. Reversed hands and a light stick switching off would look fake. So the title says **"what's in my bag"** rather than "get ready with me".
 
-## 3. Product coverage (v2: captions revised by the creator)
+## 3. Product coverage (v3: captions revised by the creator, retimed to 40 s)
 All 18 items are covered. The strap (P02) is still on screen, under the "CLEAR BAG" caption, but it has no caption of its own, as the creator asked.
 
 **Caption style:** a bold caps item name (Anton, white, black outline) that types on. Under it is a lowercase Gen Z line (Baloo 2, pastel colours that cycle), which types on second. An emoji then pops in at the end of that line.
 
 | Reel time | Caption / Gen Z line | Source | Speed |
 |---|---|---|---|
-| 0.00–1.75 | Title: "what's in my bag for", with the pill "BTS ARIRANG CONCERT · SINGAPORE" | 172.5–173.1, then 2.6– | — |
-| 1.85–4.00 | CLEAR BAG / stadium approved, no notes 💅 | 2.6–9.4 | 1.7× / 2.2× |
-| 4.00–5.50 | PHOTOCARD HOLDER / JK on my hip 24/7 🫶 | 10.8–14.4 | 2.40× |
-| 5.50–6.73 | UMBRELLA / SG weather is moody fr ☔ | 36.4–40.0 | 2.92× |
-| 6.73–8.50 | JUNGKOOK FAN / his face = my AC 🫠 | 43.8–48.4 | 2.60× |
-| 8.50–9.73 | SANITIZER / germs? not invited 🧼 | 50.9–52.2 | 1.05× |
-| 9.73–11.00 | SUNSCREEN / SPF is non-negotiable 🌞 | 55.9–57.5 | 1.26× |
-| 11.00–12.27 | LIP BALM + CLUTCH / hair & lips said: ate 💋 | 60.4–62.6 | 1.74× |
-| 12.27–13.50 | MINI POUCH / small but she carries 👛 | 66.4–69.2 | 2.27× |
-| 13.50–15.00 | RAIN PONCHO / rain or shine, we stan 🌧 | 73.6–77.6 | 2.67× |
-| 15.00–17.73 | ARMY BOMB / the real MVP 💜, then light check, bestie ✨ | 80.2–83.0 and 85.0–90.4 | 2.8× / 3.1× |
-| 17.73–19.00 | LIQUID I.V. / screaming = dehydration 💧 | 98.9–100.5 | 1.26× |
-| 19.00–20.27 | SLIPPERS / for when my feet give up 🥲 | 104.6–106.4 | 1.42× |
-| 20.27–21.50 | JUNGKOOK NAME BANNER / bias? obviously 🐰 | 108.8–110.9 | 1.70× |
-| 21.50–22.73 | FOLDABLE WATER BOTTLE / folds flat, slay 🫡 | 115.6–117.6 | 1.62× |
-| 22.73–23.73 | POWERBANK / 0% battery? not today 🔋 | 120.8–121.9 | 1.10× |
-| 23.73–25.27 | FILM-STRIP PHOTO INSERT / aesthetic? obviously ✨ | 132.4–136.4 | 2.61× |
-| 25.27–27.50 | FREEBIES / a whole bag for my ARMYs 🎀 | 153.0–156.0 and 158.4–160.4 | 3.0× / 1.6× |
-| 27.50–29.73 | Final spread; outro "see u there, ARMY!" | 172.2–176.2 | 1.2–1.3× |
+| 0.00–2.00 | Title: "what's in my bag for", with the pill "BTS ARIRANG CONCERT · SINGAPORE" | 172.5–173.1, then 2.6– | — |
+| 2.10–5.00 | CLEAR BAG / stadium approved, no notes 💅 | 2.6–9.4 | 1.37× / 1.61× |
+| 5.00–7.00 | PHOTOCARD HOLDER / JK on my hip 24/7 🫶 | 10.8–14.4 | 1.80× |
+| 7.00–8.73 | UMBRELLA / SG weather is moody fr ☔ | 36.4–40.0 | 2.08× |
+| 8.73–11.00 | JUNGKOOK FAN / his face = my AC 🫠 | 43.8–48.4 | 2.03× |
+| 11.00–12.73 | SANITIZER / germs? not invited 🧼 | 50.6–52.5 | 1.10× |
+| 12.73–14.50 | SUNSCREEN / SPF is non-negotiable 🌞 | 55.5–57.6 | 1.19× |
+| 14.50–16.27 | LIP BALM + CLUTCH / hair & lips said: ate 💋 | 60.2–62.8 | 1.47× |
+| 16.27–18.00 | MINI POUCH / small but she carries 👛 | 66.4–69.2 | 1.61× |
+| 18.00–20.00 | RAIN PONCHO / rain or shine, we stan 🌧 | 73.6–77.6 | 2.00× |
+| 20.00–23.50 | ARMY BOMB / the real MVP 💜, then light check, bestie ✨ | 80.2–83.0 and 85.0–90.4 | 2.21× / 2.42× |
+| 23.50–25.27 | LIQUID I.V. / screaming = dehydration 💧 | 98.6–100.8 | 1.25× |
+| 25.27–27.00 | SLIPPERS / for when my feet give up 🥲 | 104.4–106.6 | 1.27× |
+| 27.00–28.73 | JUNGKOOK NAME BANNER / bias? obviously 🐰 | 108.6–111.0 | 1.39× |
+| 28.73–30.50 | FOLDABLE WATER BOTTLE / folds flat, slay 🫡 | 115.5–117.9 | 1.36× |
+| 30.50–32.00 | POWERBANK / 0% battery? not today 🔋 | 120.6–122.2 | 1.07× |
+| 32.00–34.00 | FILM-STRIP PHOTO INSERT / aesthetic? obviously ✨ | 132.4–136.4 | 2.00× |
+| 34.00–37.27 | FREEBIES / a whole bag for my ARMYs 🎀 | 153.0–156.0 and 158.4–160.4 | 2.00× / 1.13× |
+| 37.27–40.00 | Final spread; outro "see u there, ARMY!" | 172.2–176.6 | 1.14× / 1.47× |
 
 **Items the creator corrected:**
 - Sunscreen
@@ -81,11 +81,11 @@ All 18 items are covered. The strap (P02) is still on screen, under the "CLEAR B
   - All 23 cuts land on 8th-note boundaries (within one frame).
   - To use your own track, replace the music bed in `_work/music.wav` and re-mux.
 
-## 6. QA results (v2 render, same 29.73 s timeline)
+## 6. QA results (v3 render, 40.00 s; retimed from 29.73 s at the creator's request)
 | Check | Result |
 |---|---|
-| Duration | 29.73 s (target 28–32 s) ✅ |
-| Frames | 892 at a constant 30 fps; decodes with no errors ✅ |
+| Duration | 40.00 s (creator asked for 40 s instead of the original 30 s target) ✅ |
+| Frames | 1200 at a constant 30 fps; decodes with no errors ✅ |
 | Black frames or bars | none (`blackdetect`) ✅ |
 | Audio | −16.7 LUFS integrated, peak −1.66 dBFS, no clipping ✅ |
 | Every item captioned and visible while its caption is up; Gen Z lines and emoji fit the width | ✅ checked on frame sheets every 0.25 s and on full-resolution crops |

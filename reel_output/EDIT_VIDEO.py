@@ -38,32 +38,32 @@ GRADE = "eq=contrast=1.06:brightness=0.012:saturation=1.12:gamma=1.02,unsharp=5:
 # ---------------------------------------------------------------------------
 TIMELINE = [
     dict(id="hook",  src=(172.5, 173.1), out=0.50, caption=None, zoom=(1.35, 0.5, 0.52), role="hook: final spread flash"),
-    dict(id="P01",   src=(2.6, 6.4),     out=2.25, caption="CLEAR BAG", sub="stadium approved, no notes", emoji="💅", cap_at=1.35, pos="low", role="title + bag reveal"),
-    dict(id="P02",   src=(6.6, 9.4),     out=1.25, caption="CLEAR BAG", sub="stadium approved, no notes", emoji="💅", pos="low", continue_caption=True, role="strap unclipped (bag caption continues, strap not captioned on request)"),
-    dict(id="P03",   src=(10.8, 14.4),   out=1.50, caption="PHOTOCARD HOLDER", sub="JK on my hip 24/7", emoji="🫶", pos="top", zoom=(1.12, 0.45, 0.55)),
-    dict(id="P04",   src=(36.4, 40.0),   out=1.25, caption="UMBRELLA", sub="SG weather is moody fr", emoji="☔", pos="low"),
-    dict(id="P05",   src=(43.8, 48.4),   out=1.75, caption="JUNGKOOK FAN", sub="his face = my AC", emoji="🫠", pos="low"),
-    dict(id="P06",   src=(50.9, 52.2),   out=1.25, caption="SANITIZER", sub="germs? not invited", emoji="🧼", pos="low", zoom=(1.2, 0.55, 0.40)),
-    dict(id="P07",   src=(55.9, 57.5),   out=1.25, caption="SUNSCREEN", sub="SPF is non-negotiable", emoji="🌞", pos="low", zoom=(1.25, 0.45, 0.45)),
-    dict(id="P08",   src=(60.4, 62.6),   out=1.25, caption="LIP BALM + CLUTCH", sub="hair & lips said: ate", emoji="💋", pos="low", zoom=(1.25, 0.50, 0.40)),
-    dict(id="P09",   src=(66.4, 69.2),   out=1.25, caption="MINI POUCH", sub="small but she carries", emoji="👛", pos="low", zoom=(1.2, 0.45, 0.40)),
-    dict(id="P10",   src=(73.6, 77.6),   out=1.50, caption="RAIN PONCHO", sub="rain or shine, we stan", emoji="🌧", pos="low"),
-    dict(id="P11a",  src=(80.2, 83.0),   out=1.00, caption="ARMY BOMB", sub="the real MVP", emoji="💜", pos="low"),
-    dict(id="P11b",  src=(85.0, 90.4),   out=1.75, caption="ARMY BOMB", sub="light check, bestie", emoji="✨", pos="low", continue_caption=True),
-    dict(id="P12",   src=(98.9, 100.5),  out=1.25, caption="LIQUID I.V.", sub="screaming = dehydration", emoji="💧", pos="low"),
-    dict(id="P13",   src=(104.6, 106.4), out=1.25, caption="SLIPPERS", sub="for when my feet give up", emoji="🥲", pos="low"),
-    dict(id="P14",   src=(108.8, 110.9), out=1.25, caption="JUNGKOOK NAME BANNER", sub="bias? obviously", emoji="🐰", pos="low"),
-    dict(id="P15",   src=(115.6, 117.6), out=1.25, caption="FOLDABLE WATER BOTTLE", sub="folds flat, slay", emoji="🫡", pos="low", zoom=(1.15, 0.50, 0.35)),
-    dict(id="P16",   src=(120.8, 121.9), out=1.00, caption="POWERBANK", sub="0% battery? not today", emoji="🔋", pos="low", zoom=(1.15, 0.55, 0.30)),
-    dict(id="P17",   src=(132.4, 136.4), out=1.50, caption="FILM-STRIP PHOTO INSERT", sub="aesthetic? obviously", emoji="✨", pos="low", zoom=(1.12, 0.50, 0.45)),
-    dict(id="P18a",  src=(153.0, 156.0), out=1.00, caption="FREEBIES", sub="a whole bag for my ARMYs", emoji="🎀", pos="low"),
-    dict(id="P18b",  src=(158.4, 160.4), out=1.25, caption="FREEBIES", sub="a whole bag for my ARMYs", emoji="🎀", pos="low", continue_caption=True),
-    dict(id="end1",  src=(172.2, 173.4), out=1.00, caption=None, zoom=(1.35, 0.5, 0.52), role="final reveal"),
-    dict(id="end2",  src=(174.6, 176.2), out=1.25, caption=None, zoom=(1.35, 0.5, 0.52), role="final reveal (thumbs up)"),
+    dict(id="P01",   src=(2.6, 6.4), out=2.75, caption="CLEAR BAG", sub="stadium approved, no notes", emoji="💅", cap_at=1.60, pos="low", role="title + bag reveal"),
+    dict(id="P02",   src=(6.6, 9.4), out=1.75, caption="CLEAR BAG", sub="stadium approved, no notes", emoji="💅", pos="low", continue_caption=True, role="strap unclipped (bag caption continues, strap not captioned on request)"),
+    dict(id="P03",   src=(10.8, 14.4), out=2.00, caption="PHOTOCARD HOLDER", sub="JK on my hip 24/7", emoji="🫶", pos="top", zoom=(1.12, 0.45, 0.55)),
+    dict(id="P04",   src=(36.4, 40.0), out=1.75, caption="UMBRELLA", sub="SG weather is moody fr", emoji="☔", pos="low"),
+    dict(id="P05",   src=(43.8, 48.4), out=2.25, caption="JUNGKOOK FAN", sub="his face = my AC", emoji="🫠", pos="low"),
+    dict(id="P06",   src=(50.6, 52.5), out=1.75, caption="SANITIZER", sub="germs? not invited", emoji="🧼", pos="low", zoom=(1.2, 0.55, 0.40)),
+    dict(id="P07",   src=(55.5, 57.6), out=1.75, caption="SUNSCREEN", sub="SPF is non-negotiable", emoji="🌞", pos="low", zoom=(1.25, 0.45, 0.45)),
+    dict(id="P08",   src=(60.2, 62.8), out=1.75, caption="LIP BALM + CLUTCH", sub="hair & lips said: ate", emoji="💋", pos="low", zoom=(1.25, 0.50, 0.40)),
+    dict(id="P09",   src=(66.4, 69.2), out=1.75, caption="MINI POUCH", sub="small but she carries", emoji="👛", pos="low", zoom=(1.2, 0.45, 0.40)),
+    dict(id="P10",   src=(73.6, 77.6), out=2.00, caption="RAIN PONCHO", sub="rain or shine, we stan", emoji="🌧", pos="low"),
+    dict(id="P11a",  src=(80.2, 83.0), out=1.25, caption="ARMY BOMB", sub="the real MVP", emoji="💜", pos="low"),
+    dict(id="P11b",  src=(85.0, 90.4), out=2.25, caption="ARMY BOMB", sub="light check, bestie", emoji="✨", pos="low", continue_caption=True),
+    dict(id="P12",   src=(98.6, 100.8), out=1.75, caption="LIQUID I.V.", sub="screaming = dehydration", emoji="💧", pos="low"),
+    dict(id="P13",   src=(104.4, 106.6), out=1.75, caption="SLIPPERS", sub="for when my feet give up", emoji="🥲", pos="low"),
+    dict(id="P14",   src=(108.6, 111.0), out=1.75, caption="JUNGKOOK NAME BANNER", sub="bias? obviously", emoji="🐰", pos="low"),
+    dict(id="P15",   src=(115.5, 117.9), out=1.75, caption="FOLDABLE WATER BOTTLE", sub="folds flat, slay", emoji="🫡", pos="low", zoom=(1.15, 0.50, 0.35)),
+    dict(id="P16",   src=(120.6, 122.2), out=1.50, caption="POWERBANK", sub="0% battery? not today", emoji="🔋", pos="low", zoom=(1.15, 0.55, 0.30)),
+    dict(id="P17",   src=(132.4, 136.4), out=2.00, caption="FILM-STRIP PHOTO INSERT", sub="aesthetic? obviously", emoji="✨", pos="low", zoom=(1.12, 0.50, 0.45)),
+    dict(id="P18a",  src=(153.0, 156.0), out=1.50, caption="FREEBIES", sub="a whole bag for my ARMYs", emoji="🎀", pos="low"),
+    dict(id="P18b",  src=(158.4, 160.4), out=1.75, caption="FREEBIES", sub="a whole bag for my ARMYs", emoji="🎀", pos="low", continue_caption=True),
+    dict(id="end1",  src=(172.2, 173.6), out=1.25, caption=None, zoom=(1.35, 0.5, 0.52), role="final reveal"),
+    dict(id="end2",  src=(174.4, 176.6), out=1.50, caption=None, zoom=(1.35, 0.5, 0.52), role="final reveal (thumbs up)"),
 ]
 
 TITLE = dict(lines=[("what's in", (255, 95, 162)), ("my bag for", (255, 222, 89))],
-             pill="BTS ARIRANG CONCERT · SINGAPORE", start=0.0, end=1.75)
+             pill="BTS ARIRANG CONCERT · SINGAPORE", start=0.0, end=2.00)
 OUTRO = dict(lines=[("see u there,", (255, 95, 162)), ("ARMY!", (255, 222, 89))])
 FONT_EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
 SUB_COLOURS = [(255, 222, 89), (255, 150, 200), (140, 235, 205), (200, 180, 255)]
@@ -297,7 +297,7 @@ def title_layer(t, spec, y0=430, pill=True, t0=0.0):
         sparkle(d, 330, y0 - 40, 20 * sp * tw_, (127, 224, 196))
     if pill and spec.get("pill"):
         txt = spec["pill"]
-        n = int(max(0, (lt - 0.35)) * 60)
+        n = int(max(0, (lt - 0.35)) * 45)
         if lt > 0.35:
             ps = 54
             while font(FONT_TITLE, ps, "ExtraBold").getlength(txt) > 900:
@@ -316,11 +316,11 @@ def title_layer(t, spec, y0=430, pill=True, t0=0.0):
 
 
 def type_duration(text):
-    return min(0.30, 0.05 + 0.012 * len(text))
+    return min(0.40, 0.08 + 0.015 * len(text))
 
 
 def sub_duration(text):
-    return min(0.30, 0.05 + 0.010 * len(text))
+    return min(0.40, 0.08 + 0.013 * len(text))
 
 
 def build_overlay_schedule(timeline):
